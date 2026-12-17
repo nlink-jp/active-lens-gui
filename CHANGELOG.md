@@ -6,6 +6,17 @@ All notable changes to ActiveLens (GUI) are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.8.1] - 2026-12-17
+
+### Changed
+
+- **Bundles `active-lens` v0.9.0** (was v0.8.0). Where daylight saving starts at
+  the day's start hour, that day now begins at the change; in zones that skip
+  midnight the timeline no longer hangs. A `storage.db_path` holding a `?` is
+  used as written: until now the record went to a file named by the part before
+  it, so with such a path the app starts a new record and the old one stays
+  there. See the CLI's CHANGELOG.
+
 ## [0.8.0] - 2026-11-19
 
 ### Added
@@ -273,7 +284,8 @@ Packaging-only release; no change to the app's behaviour.
 - Developer ID signed + notarizable `.app` (Hardened Runtime), with the CLI
   bundled in `Contents/Resources`.
 
-[Unreleased]: https://github.com/nlink-jp/active-lens-gui/compare/v0.8.0...HEAD
+[Unreleased]: https://github.com/nlink-jp/active-lens-gui/compare/v0.8.1...HEAD
+[0.8.1]: https://github.com/nlink-jp/active-lens-gui/compare/v0.8.0...v0.8.1
 [0.8.0]: https://github.com/nlink-jp/active-lens-gui/compare/v0.7.0...v0.8.0
 [0.7.0]: https://github.com/nlink-jp/active-lens-gui/compare/v0.6.1...v0.7.0
 [0.6.1]: https://github.com/nlink-jp/active-lens-gui/compare/v0.6.0...v0.6.1
