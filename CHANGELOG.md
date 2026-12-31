@@ -6,6 +6,12 @@ All notable changes to ActiveLens (GUI) are documented here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- Release archives no longer contain the absolute paths of the machine that built
+  them (`strip -S` before signing), and `make verify-release` refuses an
+  archive that does.
+
 ## [0.8.1] - 2026-12-17
 
 ### Changed
